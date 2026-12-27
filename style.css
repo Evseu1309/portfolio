@@ -1,0 +1,49 @@
+body {
+    font-family: sans-serif;
+    margin:0px auto;
+    padding: 0 auto;
+    width: 1200px;
+}
+
+header{
+    background-color: orange;
+    padding: 10px 10px 10px 10px;
+}
+
+footer{
+    padding: 10px 10px 10px 10px;
+    border-top: 2px solid grey ;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+.link-header{
+    text-decoration: none;
+    background-color: #FFD300;
+    padding: 5px;
+}
+
+.link-header:hover{
+    background-color:#FFFF40;
+}
+
+.link-nav{
+    text-decoration: none;
+    margin-right:150px;
+}
+
+nav{
+    margin-top:5px;
+}
+
+.link-text{
+    text-decoration: none;
+}
+
+.link-text:hover{
+    color:lightseagreen;
+}
+
+.link-text:visited{
+    color:forestgreen ;
+}
